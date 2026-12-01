@@ -1,0 +1,2969 @@
+{
+  "generated_at": "2026-12-01T11:28:11+03:00",
+  "generator": "hardware/esp32sd/tools/dump.py",
+  "pcb": {
+    "file": "hardware\\esp32sd\\esp32sd.kicad_pcb",
+    "sha256_16": "1e6084e257f569ab",
+    "stats": {
+      "footprints": 10,
+      "pads": 50,
+      "tracks": 73,
+      "vias": 0,
+      "zones": 6,
+      "net_names": [
+        "3v3",
+        "CLK",
+        "CS1",
+        "CS2",
+        "GND",
+        "MISO",
+        "MOSI",
+        "VIN"
+      ],
+      "kicad_auto_nets": [
+        "unconnected-(U1-EN-Pad15)",
+        "unconnected-(U1-GPIO1-Pad28)",
+        "unconnected-(U1-GPIO12-Pad4)",
+        "unconnected-(U1-GPIO13-Pad3)",
+        "unconnected-(U1-GPIO14-Pad5)",
+        "unconnected-(U1-GPIO15-Pad18)",
+        "unconnected-(U1-GPIO16-Pad21)",
+        "unconnected-(U1-GPIO17-Pad22)",
+        "unconnected-(U1-GPIO2-Pad19)",
+        "unconnected-(U1-GPIO21-Pad26)",
+        "unconnected-(U1-GPIO22-Pad29)",
+        "unconnected-(U1-GPIO25-Pad8)",
+        "unconnected-(U1-GPIO26-Pad7)",
+        "unconnected-(U1-GPIO27-Pad6)",
+        "unconnected-(U1-GPIO3-Pad27)",
+        "unconnected-(U1-GPIO32-Pad10)",
+        "unconnected-(U1-GPIO33-Pad9)",
+        "unconnected-(U1-GPIO34-Pad12)",
+        "unconnected-(U1-GPIO35-Pad11)",
+        "unconnected-(U1-GPIO36-Pad14)",
+        "unconnected-(U1-GPIO39-Pad13)"
+      ]
+    },
+    "components": [
+      {
+        "ref": "H1",
+        "value": "MountingHole",
+        "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+        "at": [
+          59.0,
+          55.0
+        ],
+        "rotation": 0.0,
+        "pads": 1
+      },
+      {
+        "ref": "H2",
+        "value": "MountingHole",
+        "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+        "at": [
+          8.0,
+          55.0
+        ],
+        "rotation": 0.0,
+        "pads": 1
+      },
+      {
+        "ref": "H3",
+        "value": "MountingHole",
+        "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+        "at": [
+          8.0,
+          7.0
+        ],
+        "rotation": 0.0,
+        "pads": 1
+      },
+      {
+        "ref": "H4",
+        "value": "MountingHole",
+        "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+        "at": [
+          59.0,
+          7.0
+        ],
+        "rotation": 0.0,
+        "pads": 1
+      },
+      {
+        "ref": "J1",
+        "value": "Conn_01x06_Socket",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical",
+        "at": [
+          56.6,
+          32.37
+        ],
+        "rotation": 0.0,
+        "pads": 6
+      },
+      {
+        "ref": "J2",
+        "value": "Conn_01x06_Socket",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical",
+        "at": [
+          49.525,
+          32.4
+        ],
+        "rotation": 0.0,
+        "pads": 6
+      },
+      {
+        "ref": "J3",
+        "value": "Screw_Terminal_01x02",
+        "footprint": "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm",
+        "at": [
+          5.65,
+          45.03
+        ],
+        "rotation": 90.0,
+        "pads": 2
+      },
+      {
+        "ref": "J4",
+        "value": "Conn_01x01_Pin",
+        "footprint": "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical",
+        "at": [
+          45.725,
+          38.492
+        ],
+        "rotation": 0.0,
+        "pads": 1
+      },
+      {
+        "ref": "J5",
+        "value": "Conn_01x01_Pin",
+        "footprint": "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical",
+        "at": [
+          53.075,
+          32.342
+        ],
+        "rotation": 0.0,
+        "pads": 1
+      },
+      {
+        "ref": "U1",
+        "value": "~",
+        "footprint": "ESP32_Footprints:ESP32_30pin",
+        "at": [
+          27.253,
+          28.06
+        ],
+        "rotation": 0.0,
+        "pads": 30
+      }
+    ],
+    "pads": [
+      {
+        "ref": "H1",
+        "pad": "1",
+        "net": null,
+        "type": "thru_hole",
+        "shape": "circle",
+        "xy": [
+          59.0,
+          55.0
+        ],
+        "size": [
+          6.4,
+          6.4
+        ],
+        "drill": 3.2,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "H2",
+        "pad": "1",
+        "net": null,
+        "type": "thru_hole",
+        "shape": "circle",
+        "xy": [
+          8.0,
+          55.0
+        ],
+        "size": [
+          6.4,
+          6.4
+        ],
+        "drill": 3.2,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "H3",
+        "pad": "1",
+        "net": null,
+        "type": "thru_hole",
+        "shape": "circle",
+        "xy": [
+          8.0,
+          7.0
+        ],
+        "size": [
+          6.4,
+          6.4
+        ],
+        "drill": 3.2,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "H4",
+        "pad": "1",
+        "net": null,
+        "type": "thru_hole",
+        "shape": "circle",
+        "xy": [
+          59.0,
+          7.0
+        ],
+        "size": [
+          6.4,
+          6.4
+        ],
+        "drill": 3.2,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J1",
+        "pad": "1",
+        "net": "3v3",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          56.6,
+          32.37
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J1",
+        "pad": "2",
+        "net": "CS2",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          56.6,
+          34.91
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J1",
+        "pad": "3",
+        "net": "MOSI",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          56.6,
+          37.45
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J1",
+        "pad": "4",
+        "net": "CLK",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          56.6,
+          39.99
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J1",
+        "pad": "5",
+        "net": "MISO",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          56.6,
+          42.53
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J1",
+        "pad": "6",
+        "net": "GND",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          56.6,
+          45.07
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J2",
+        "pad": "1",
+        "net": "3v3",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          49.525,
+          32.4
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J2",
+        "pad": "2",
+        "net": "CS1",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          49.525,
+          34.94
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J2",
+        "pad": "3",
+        "net": "MOSI",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          49.525,
+          37.48
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J2",
+        "pad": "4",
+        "net": "CLK",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          49.525,
+          40.02
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J2",
+        "pad": "5",
+        "net": "MISO",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          49.525,
+          42.56
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J2",
+        "pad": "6",
+        "net": "GND",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          49.525,
+          45.1
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J3",
+        "pad": "1",
+        "net": "VIN",
+        "type": "thru_hole",
+        "shape": "circle",
+        "xy": [
+          5.65,
+          45.03
+        ],
+        "size": [
+          4.0,
+          4.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J3",
+        "pad": "2",
+        "net": "GND",
+        "type": "thru_hole",
+        "shape": "circle",
+        "xy": [
+          5.65,
+          50.03
+        ],
+        "size": [
+          4.0,
+          4.0
+        ],
+        "drill": 1.0,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J4",
+        "pad": "1",
+        "net": "CLK",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          45.725,
+          38.492
+        ],
+        "size": [
+          2.0,
+          2.0
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "J5",
+        "pad": "1",
+        "net": "3v3",
+        "type": "thru_hole",
+        "shape": "rect",
+        "xy": [
+          53.075,
+          32.342
+        ],
+        "size": [
+          1.35,
+          1.35
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "1",
+        "net": "VIN",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          45.08
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "10",
+        "net": "unconnected-(U1-GPIO32-Pad10)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          22.22
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "11",
+        "net": "unconnected-(U1-GPIO35-Pad11)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          19.68
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "12",
+        "net": "unconnected-(U1-GPIO34-Pad12)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          17.14
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "13",
+        "net": "unconnected-(U1-GPIO39-Pad13)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          14.6
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "14",
+        "net": "unconnected-(U1-GPIO36-Pad14)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          12.06
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "15",
+        "net": "unconnected-(U1-EN-Pad15)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          9.52
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "16",
+        "net": "3v3",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          45.08
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "17",
+        "net": "GND",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          42.54
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "18",
+        "net": "unconnected-(U1-GPIO15-Pad18)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          40.0
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "19",
+        "net": "unconnected-(U1-GPIO2-Pad19)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          37.46
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "2",
+        "net": "GND",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          42.54
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "20",
+        "net": "CS1",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          34.92
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "21",
+        "net": "unconnected-(U1-GPIO16-Pad21)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          32.38
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "22",
+        "net": "unconnected-(U1-GPIO17-Pad22)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          29.84
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "23",
+        "net": "CS2",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          27.3
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "24",
+        "net": "CLK",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          24.76
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "25",
+        "net": "MISO",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          22.22
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "26",
+        "net": "unconnected-(U1-GPIO21-Pad26)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          19.68
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "27",
+        "net": "unconnected-(U1-GPIO3-Pad27)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          17.14
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "28",
+        "net": "unconnected-(U1-GPIO1-Pad28)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          14.6
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "29",
+        "net": "unconnected-(U1-GPIO22-Pad29)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          12.06
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "3",
+        "net": "unconnected-(U1-GPIO13-Pad3)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          40.0
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "30",
+        "net": "MOSI",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          40.725,
+          9.52
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "4",
+        "net": "unconnected-(U1-GPIO12-Pad4)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          37.46
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "5",
+        "net": "unconnected-(U1-GPIO14-Pad5)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          34.92
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "6",
+        "net": "unconnected-(U1-GPIO27-Pad6)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          32.38
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "7",
+        "net": "unconnected-(U1-GPIO26-Pad7)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          29.84
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "8",
+        "net": "unconnected-(U1-GPIO25-Pad8)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          27.3
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      },
+      {
+        "ref": "U1",
+        "pad": "9",
+        "net": "unconnected-(U1-GPIO33-Pad9)",
+        "type": "thru_hole",
+        "shape": "oval",
+        "xy": [
+          15.325,
+          24.76
+        ],
+        "size": [
+          1.8,
+          2.5
+        ],
+        "drill": 0.8,
+        "copper": [
+          "B.Cu",
+          "F.Cu"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "net": "CLK",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          45.675,
+          26.155
+        ],
+        "end": [
+          44.28,
+          24.76
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          56.572,
+          40.005
+        ],
+        "end": [
+          49.528,
+          40.005
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          44.28,
+          24.76
+        ],
+        "end": [
+          40.725,
+          24.76
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          49.525,
+          40.02
+        ],
+        "end": [
+          47.365,
+          40.02
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          45.675,
+          38.33
+        ],
+        "end": [
+          45.675,
+          26.155
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          47.365,
+          40.02
+        ],
+        "end": [
+          45.675,
+          38.33
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          39.99
+        ],
+        "end": [
+          49.555,
+          39.99
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.555,
+          39.99
+        ],
+        "end": [
+          49.525,
+          40.02
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          47.253,
+          40.02
+        ],
+        "end": [
+          45.725,
+          38.492
+        ]
+      },
+      {
+        "net": "CLK",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.525,
+          40.02
+        ],
+        "end": [
+          47.253,
+          40.02
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          49.555,
+          32.37
+        ],
+        "end": [
+          49.525,
+          32.4
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          59.575,
+          47.755
+        ],
+        "end": [
+          43.4,
+          47.755
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          43.4,
+          47.755
+        ],
+        "end": [
+          40.725,
+          45.08
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          32.37
+        ],
+        "end": [
+          59.34,
+          32.37
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          59.34,
+          32.37
+        ],
+        "end": [
+          61.7,
+          34.73
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          61.7,
+          45.63
+        ],
+        "end": [
+          59.575,
+          47.755
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          32.37
+        ],
+        "end": [
+          49.555,
+          32.37
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          61.7,
+          34.73
+        ],
+        "end": [
+          61.7,
+          45.63
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          53.017,
+          32.4
+        ],
+        "end": [
+          53.075,
+          32.342
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          53.075,
+          32.342
+        ],
+        "end": [
+          56.572,
+          32.342
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.572,
+          32.342
+        ],
+        "end": [
+          56.6,
+          32.37
+        ]
+      },
+      {
+        "net": "3v3",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.525,
+          32.4
+        ],
+        "end": [
+          53.017,
+          32.4
+        ]
+      },
+      {
+        "net": "CS1",
+        "layer": "F.Cu",
+        "width": 1.5,
+        "start": [
+          40.745,
+          34.94
+        ],
+        "end": [
+          40.725,
+          34.92
+        ]
+      },
+      {
+        "net": "CS1",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.525,
+          34.94
+        ],
+        "end": [
+          40.745,
+          34.94
+        ]
+      },
+      {
+        "net": "CS1",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          40.745,
+          34.94
+        ],
+        "end": [
+          40.725,
+          34.92
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          61.675,
+          34.455
+        ],
+        "end": [
+          61.675,
+          28.48
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          61.675,
+          28.48
+        ],
+        "end": [
+          58.4,
+          25.205
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          58.4,
+          25.205
+        ],
+        "end": [
+          49.525,
+          25.205
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.555,
+          37.45
+        ],
+        "end": [
+          49.525,
+          37.48
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          37.45
+        ],
+        "end": [
+          49.555,
+          37.45
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          48.125,
+          13.105
+        ],
+        "end": [
+          44.54,
+          9.52
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          37.45
+        ],
+        "end": [
+          58.68,
+          37.45
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.525,
+          25.205
+        ],
+        "end": [
+          48.125,
+          23.805
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          48.125,
+          23.805
+        ],
+        "end": [
+          48.125,
+          13.105
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          44.54,
+          9.52
+        ],
+        "end": [
+          40.725,
+          9.52
+        ]
+      },
+      {
+        "net": "MOSI",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          58.68,
+          37.45
+        ],
+        "end": [
+          61.675,
+          34.455
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          56.595,
+          42.54
+        ],
+        "end": [
+          49.55,
+          42.54
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          57.275,
+          47.755
+        ],
+        "end": [
+          40.7,
+          47.755
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          58.4,
+          46.63
+        ],
+        "end": [
+          57.275,
+          47.755
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          42.53
+        ],
+        "end": [
+          57.75,
+          42.53
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          38.675,
+          22.305
+        ],
+        "end": [
+          39.75,
+          22.305
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          42.53
+        ],
+        "end": [
+          49.555,
+          42.53
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.555,
+          42.53
+        ],
+        "end": [
+          49.525,
+          42.56
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          58.4,
+          43.18
+        ],
+        "end": [
+          58.4,
+          46.63
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          37.675,
+          44.73
+        ],
+        "end": [
+          37.675,
+          23.305
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          37.675,
+          23.305
+        ],
+        "end": [
+          38.675,
+          22.305
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          57.75,
+          42.53
+        ],
+        "end": [
+          58.4,
+          43.18
+        ]
+      },
+      {
+        "net": "MISO",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          40.7,
+          47.755
+        ],
+        "end": [
+          37.675,
+          44.73
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          10.448,
+          42.54
+        ],
+        "end": [
+          15.338,
+          42.54
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          7.938,
+          40.03
+        ],
+        "end": [
+          10.448,
+          42.54
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          46.515,
+          45.11
+        ],
+        "end": [
+          43.955,
+          42.55
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          49.52,
+          45.11
+        ],
+        "end": [
+          46.515,
+          45.11
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          56.595,
+          45.08
+        ],
+        "end": [
+          49.55,
+          45.08
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          5.662,
+          40.03
+        ],
+        "end": [
+          7.938,
+          40.03
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          43.955,
+          42.55
+        ],
+        "end": [
+          40.72,
+          42.55
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          5.65,
+          40.03
+        ],
+        "end": [
+          5.663,
+          40.017
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.555,
+          45.07
+        ],
+        "end": [
+          49.525,
+          45.1
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          5.663,
+          40.017
+        ],
+        "end": [
+          9.35,
+          40.017
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          11.873,
+          42.54
+        ],
+        "end": [
+          15.325,
+          42.54
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          46.52,
+          45.1
+        ],
+        "end": [
+          43.96,
+          42.54
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          49.525,
+          45.1
+        ],
+        "end": [
+          46.52,
+          45.1
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          45.07
+        ],
+        "end": [
+          49.555,
+          45.07
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          43.96,
+          42.54
+        ],
+        "end": [
+          40.725,
+          42.54
+        ]
+      },
+      {
+        "net": "GND",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          9.35,
+          40.017
+        ],
+        "end": [
+          11.873,
+          42.54
+        ]
+      },
+      {
+        "net": "VIN",
+        "layer": "F.Cu",
+        "width": 1.0,
+        "start": [
+          5.662,
+          45.03
+        ],
+        "end": [
+          15.287,
+          45.03
+        ]
+      },
+      {
+        "net": "VIN",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          14.363,
+          46.042
+        ],
+        "end": [
+          15.325,
+          45.08
+        ]
+      },
+      {
+        "net": "VIN",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          6.662,
+          46.042
+        ],
+        "end": [
+          14.363,
+          46.042
+        ]
+      },
+      {
+        "net": "VIN",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          5.65,
+          45.03
+        ],
+        "end": [
+          6.662,
+          46.042
+        ]
+      },
+      {
+        "net": "CS2",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          59.575,
+          33.405
+        ],
+        "end": [
+          59.575,
+          29.455
+        ]
+      },
+      {
+        "net": "CS2",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          57.42,
+          27.3
+        ],
+        "end": [
+          40.725,
+          27.3
+        ]
+      },
+      {
+        "net": "CS2",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          56.6,
+          34.91
+        ],
+        "end": [
+          58.07,
+          34.91
+        ]
+      },
+      {
+        "net": "CS2",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          59.575,
+          29.455
+        ],
+        "end": [
+          57.42,
+          27.3
+        ]
+      },
+      {
+        "net": "CS2",
+        "layer": "B.Cu",
+        "width": 1.0,
+        "start": [
+          58.07,
+          34.91
+        ],
+        "end": [
+          59.575,
+          33.405
+        ]
+      }
+    ],
+    "vias": [],
+    "zones": [
+      {
+        "index": 0,
+        "net": null,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "connect_pads": {
+          "mode": "thermal",
+          "clearance_mm": 0.0
+        },
+        "min_thickness_mm": 0.25,
+        "outline_points": 7,
+        "filled_polygons": []
+      },
+      {
+        "index": 1,
+        "net": null,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "connect_pads": {
+          "mode": "yes",
+          "clearance_mm": 0.6
+        },
+        "min_thickness_mm": 0.25,
+        "outline_points": 4,
+        "filled_polygons": [
+          {
+            "layer": "F.Cu",
+            "points": 1726,
+            "island_flag": true
+          },
+          {
+            "layer": "B.Cu",
+            "points": 1564,
+            "island_flag": true
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "net": null,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "connect_pads": {
+          "mode": "thermal",
+          "clearance_mm": 0.0
+        },
+        "min_thickness_mm": 0.25,
+        "outline_points": 4,
+        "filled_polygons": []
+      },
+      {
+        "index": 3,
+        "net": null,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "connect_pads": {
+          "mode": "thermal",
+          "clearance_mm": 0.0
+        },
+        "min_thickness_mm": 0.25,
+        "outline_points": 4,
+        "filled_polygons": []
+      },
+      {
+        "index": 4,
+        "net": null,
+        "layers": [
+          "F.Cu",
+          "B.Cu"
+        ],
+        "connect_pads": {
+          "mode": "thermal",
+          "clearance_mm": 0.0
+        },
+        "min_thickness_mm": 0.25,
+        "outline_points": 4,
+        "filled_polygons": []
+      },
+      {
+        "index": 5,
+        "net": null,
+        "layers": [],
+        "connect_pads": {
+          "mode": "thermal",
+          "clearance_mm": 0.0
+        },
+        "min_thickness_mm": 0.25,
+        "outline_points": 4,
+        "filled_polygons": []
+      }
+    ],
+    "connectivity": {
+      "null": {
+        "island_count": 4,
+        "islands": [
+          [
+            "H1.1"
+          ],
+          [
+            "H2.1"
+          ],
+          [
+            "H3.1"
+          ],
+          [
+            "H4.1"
+          ]
+        ]
+      },
+      "CLK": {
+        "island_count": 1,
+        "islands": [
+          [
+            "J1.4",
+            "J2.4",
+            "J4.1",
+            "U1.24"
+          ]
+        ]
+      },
+      "3v3": {
+        "island_count": 1,
+        "islands": [
+          [
+            "J1.1",
+            "J2.1",
+            "J5.1",
+            "U1.16"
+          ]
+        ]
+      },
+      "CS1": {
+        "island_count": 1,
+        "islands": [
+          [
+            "J2.2",
+            "U1.20"
+          ]
+        ]
+      },
+      "MOSI": {
+        "island_count": 1,
+        "islands": [
+          [
+            "J1.3",
+            "J2.3",
+            "U1.30"
+          ]
+        ]
+      },
+      "MISO": {
+        "island_count": 1,
+        "islands": [
+          [
+            "J1.5",
+            "J2.5",
+            "U1.25"
+          ]
+        ]
+      },
+      "GND": {
+        "island_count": 3,
+        "islands": [
+          [
+            "J1.6",
+            "J2.6",
+            "U1.17"
+          ],
+          [
+            "J3.2"
+          ],
+          [
+            "U1.2"
+          ]
+        ]
+      },
+      "VIN": {
+        "island_count": 1,
+        "islands": [
+          [
+            "J3.1",
+            "U1.1"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO13-Pad3)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.3"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO12-Pad4)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.4"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO14-Pad5)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.5"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO27-Pad6)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.6"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO26-Pad7)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.7"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO25-Pad8)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.8"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO33-Pad9)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.9"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO32-Pad10)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.10"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO35-Pad11)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.11"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO34-Pad12)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.12"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO39-Pad13)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.13"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO36-Pad14)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.14"
+          ]
+        ]
+      },
+      "unconnected-(U1-EN-Pad15)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.15"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO15-Pad18)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.18"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO2-Pad19)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.19"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO16-Pad21)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.21"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO17-Pad22)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.22"
+          ]
+        ]
+      },
+      "CS2": {
+        "island_count": 1,
+        "islands": [
+          [
+            "J1.2",
+            "U1.23"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO21-Pad26)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.26"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO3-Pad27)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.27"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO1-Pad28)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.28"
+          ]
+        ]
+      },
+      "unconnected-(U1-GPIO22-Pad29)": {
+        "island_count": 1,
+        "islands": [
+          [
+            "U1.29"
+          ]
+        ]
+      }
+    },
+    "clearance_risk": [],
+    "dangling_track_ends": [
+      {
+        "end": "start",
+        "xy": [
+          5.662,
+          40.03
+        ],
+        "net": "GND",
+        "layer": "F.Cu",
+        "track": [
+          [
+            5.662,
+            40.03
+          ],
+          [
+            7.938,
+            40.03
+          ]
+        ]
+      }
+    ],
+    "silk_over_pads": {
+      "items_checked": 81,
+      "overlaps": [
+        {
+          "owner": "H2",
+          "kind": "text 'H2'",
+          "line": [
+            [
+              7.45,
+              50.35
+            ],
+            [
+              8.55,
+              51.35
+            ]
+          ],
+          "pad": "J3.2",
+          "pad_xy": [
+            5.65,
+            50.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              7.53,
+              44.53
+            ],
+            [
+              8.838,
+              44.53
+            ]
+          ],
+          "pad": "J3.1",
+          "pad_xy": [
+            5.65,
+            45.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              2.53,
+              44.53
+            ],
+            [
+              3.77,
+              44.53
+            ]
+          ],
+          "pad": "J3.1",
+          "pad_xy": [
+            5.65,
+            45.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              7.53,
+              45.53
+            ],
+            [
+              8.838,
+              45.53
+            ]
+          ],
+          "pad": "J3.1",
+          "pad_xy": [
+            5.65,
+            45.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              2.53,
+              45.53
+            ],
+            [
+              3.77,
+              45.53
+            ]
+          ],
+          "pad": "J3.1",
+          "pad_xy": [
+            5.65,
+            45.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              7.53,
+              46.83
+            ],
+            [
+              10.107,
+              46.83
+            ]
+          ],
+          "pad": "J3.1",
+          "pad_xy": [
+            5.65,
+            45.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              2.53,
+              46.83
+            ],
+            [
+              3.77,
+              46.83
+            ]
+          ],
+          "pad": "J3.1",
+          "pad_xy": [
+            5.65,
+            45.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              13.27,
+              48.95
+            ],
+            [
+              5.95,
+              48.95
+            ]
+          ],
+          "pad": "J3.2",
+          "pad_xy": [
+            5.65,
+            50.03
+          ]
+        },
+        {
+          "owner": "J3",
+          "kind": "fp_line",
+          "line": [
+            [
+              5.35,
+              48.95
+            ],
+            [
+              2.53,
+              48.95
+            ]
+          ],
+          "pad": "J3.2",
+          "pad_xy": [
+            5.65,
+            50.03
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'EN'",
+          "line": [
+            [
+              15.703,
+              10.01
+            ],
+            [
+              16.803,
+              11.11
+            ]
+          ],
+          "pad": "U1.15",
+          "pad_xy": [
+            15.325,
+            9.52
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO36'",
+          "line": [
+            [
+              14.603,
+              12.51
+            ],
+            [
+              17.903,
+              13.61
+            ]
+          ],
+          "pad": "U1.14",
+          "pad_xy": [
+            15.325,
+            12.06
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO39'",
+          "line": [
+            [
+              14.603,
+              15.01
+            ],
+            [
+              17.903,
+              16.11
+            ]
+          ],
+          "pad": "U1.13",
+          "pad_xy": [
+            15.325,
+            14.6
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO34'",
+          "line": [
+            [
+              14.603,
+              17.51
+            ],
+            [
+              17.903,
+              18.61
+            ]
+          ],
+          "pad": "U1.12",
+          "pad_xy": [
+            15.325,
+            17.14
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO35'",
+          "line": [
+            [
+              14.603,
+              20.01
+            ],
+            [
+              17.903,
+              21.11
+            ]
+          ],
+          "pad": "U1.11",
+          "pad_xy": [
+            15.325,
+            19.68
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO32'",
+          "line": [
+            [
+              14.603,
+              22.51
+            ],
+            [
+              17.903,
+              23.61
+            ]
+          ],
+          "pad": "U1.10",
+          "pad_xy": [
+            15.325,
+            22.22
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO33'",
+          "line": [
+            [
+              14.603,
+              25.01
+            ],
+            [
+              17.903,
+              26.11
+            ]
+          ],
+          "pad": "U1.9",
+          "pad_xy": [
+            15.325,
+            24.76
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO25'",
+          "line": [
+            [
+              14.603,
+              27.51
+            ],
+            [
+              17.903,
+              28.61
+            ]
+          ],
+          "pad": "U1.8",
+          "pad_xy": [
+            15.325,
+            27.3
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO26'",
+          "line": [
+            [
+              14.603,
+              30.01
+            ],
+            [
+              17.903,
+              31.11
+            ]
+          ],
+          "pad": "U1.7",
+          "pad_xy": [
+            15.325,
+            29.84
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO27'",
+          "line": [
+            [
+              14.603,
+              32.51
+            ],
+            [
+              17.903,
+              33.61
+            ]
+          ],
+          "pad": "U1.6",
+          "pad_xy": [
+            15.325,
+            32.38
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO14'",
+          "line": [
+            [
+              14.603,
+              35.01
+            ],
+            [
+              17.903,
+              36.11
+            ]
+          ],
+          "pad": "U1.5",
+          "pad_xy": [
+            15.325,
+            34.92
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO12'",
+          "line": [
+            [
+              14.603,
+              37.51
+            ],
+            [
+              17.903,
+              38.61
+            ]
+          ],
+          "pad": "U1.4",
+          "pad_xy": [
+            15.325,
+            37.46
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GPIO13'",
+          "line": [
+            [
+              14.603,
+              40.01
+            ],
+            [
+              17.903,
+              41.11
+            ]
+          ],
+          "pad": "U1.3",
+          "pad_xy": [
+            15.325,
+            40.0
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'GND'",
+          "line": [
+            [
+              15.428,
+              42.51
+            ],
+            [
+              17.078,
+              43.61
+            ]
+          ],
+          "pad": "U1.2",
+          "pad_xy": [
+            15.325,
+            42.54
+          ]
+        },
+        {
+          "owner": "U1",
+          "kind": "text 'VIN'",
+          "line": [
+            [
+              15.928,
+              45.01
+            ],
+            [
+              17.578,
+              46.11
+            ]
+          ],
+          "pad": "U1.1",
+          "pad_xy": [
+            15.325,
+            45.08
+          ]
+        }
+      ]
+    }
+  }
+}

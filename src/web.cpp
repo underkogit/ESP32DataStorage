@@ -295,9 +295,9 @@ void handleApiCardsList() {
             readyCount++;
             uint64_t tot = s->fs().totalBytes();
             uint64_t used = s->fs().usedBytes();
-            json += ",\"totalBytes\":" + String((uint32_t)tot);
-            json += ",\"usedBytes\":" + String((uint32_t)used);
-            json += ",\"freeBytes\":" + String((uint32_t)(tot - used));
+            json += ",\"totalBytes\":" + String((uint64_t)tot);
+            json += ",\"usedBytes\":" + String((uint64_t)used);
+            json += ",\"freeBytes\":" + String((uint64_t)(tot - used));
             json += ",\"type\":" + String((int)s->fs().cardType());
         }
         json += "}";
@@ -340,9 +340,9 @@ void handleApiFileInfo() {
         ",\"dir\":" + (isDir ? "true" : "false") +
         ",\"size\":" + String(st_size) +
         ",\"children\":" + String(n_children) +
-        ",\"totalBytes\":" + String((uint32_t)total) +
-        ",\"usedBytes\":" + String((uint32_t)used) +
-        ",\"freeBytes\":" + String((uint32_t)freeb) +
+        ",\"totalBytes\":" + String((uint64_t)total) +
+        ",\"usedBytes\":" + String((uint64_t)used) +
+        ",\"freeBytes\":" + String((uint64_t)freeb) +
         "}";
     logging::put("[API] /api/file/info card=" + String(card) + " path=" + path +
                  (isDir ? String(" (dir, ") + n_children + " об.)" : String(" (file, ") + String(st_size) + " Б)"));

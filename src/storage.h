@@ -27,6 +27,7 @@ private:
     SPIClass* _spi;
     fs::SDFS* _sd;
     bool _ready;
+    uint8_t _fails;
     char _mount[10];
 };
 

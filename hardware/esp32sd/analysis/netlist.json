@@ -1,0 +1,949 @@
+{
+  "generated_at": "2026-12-01T11:28:11+03:00",
+  "generator": "hardware/esp32sd/tools/dump.py",
+  "schematic": {
+    "file": "hardware\\esp32sd\\esp32sd.kicad_sch",
+    "sha256_16": "0463281f85b3f58e",
+    "counts": {
+      "wire": 0,
+      "bus": 0,
+      "junction": 0,
+      "no_connect": 21,
+      "label": 0,
+      "global_label": 0,
+      "text": 0
+    },
+    "symbols": [
+      {
+        "ref": "J5",
+        "lib_id": "Connector:Conn_01x01_Pin",
+        "value": "Conn_01x01_Pin"
+      },
+      {
+        "ref": "H2",
+        "lib_id": "Mechanical:MountingHole",
+        "value": "MountingHole"
+      },
+      {
+        "ref": "H4",
+        "lib_id": "Mechanical:MountingHole",
+        "value": "MountingHole"
+      },
+      {
+        "ref": "J4",
+        "lib_id": "Connector:Conn_01x01_Pin",
+        "value": "Conn_01x01_Pin"
+      },
+      {
+        "ref": "H1",
+        "lib_id": "Mechanical:MountingHole",
+        "value": "MountingHole"
+      },
+      {
+        "ref": "J3",
+        "lib_id": "Connector:Screw_Terminal_01x02",
+        "value": "Screw_Terminal_01x02"
+      },
+      {
+        "ref": "J1",
+        "lib_id": "Connector:Conn_01x06_Socket",
+        "value": "Conn_01x06_Socket"
+      },
+      {
+        "ref": "U1",
+        "lib_id": "esp32_30pin_revised:ESP32_30Pin",
+        "value": ""
+      },
+      {
+        "ref": "H3",
+        "lib_id": "Mechanical:MountingHole",
+        "value": "MountingHole"
+      },
+      {
+        "ref": "J2",
+        "lib_id": "Connector:Conn_01x06_Socket",
+        "value": "Conn_01x06_Socket"
+      }
+    ],
+    "pin_names": {
+      "J1.1": {
+        "name": "Pin_1",
+        "etype": "passive"
+      },
+      "J1.2": {
+        "name": "Pin_2",
+        "etype": "passive"
+      },
+      "J1.3": {
+        "name": "Pin_3",
+        "etype": "passive"
+      },
+      "J1.4": {
+        "name": "Pin_4",
+        "etype": "passive"
+      },
+      "J1.5": {
+        "name": "Pin_5",
+        "etype": "passive"
+      },
+      "J1.6": {
+        "name": "Pin_6",
+        "etype": "passive"
+      },
+      "J2.1": {
+        "name": "Pin_1",
+        "etype": "passive"
+      },
+      "J2.2": {
+        "name": "Pin_2",
+        "etype": "passive"
+      },
+      "J2.3": {
+        "name": "Pin_3",
+        "etype": "passive"
+      },
+      "J2.4": {
+        "name": "Pin_4",
+        "etype": "passive"
+      },
+      "J2.5": {
+        "name": "Pin_5",
+        "etype": "passive"
+      },
+      "J2.6": {
+        "name": "Pin_6",
+        "etype": "passive"
+      },
+      "J3.1": {
+        "name": "Pin_1",
+        "etype": "passive"
+      },
+      "J3.2": {
+        "name": "Pin_2",
+        "etype": "passive"
+      },
+      "J4.1": {
+        "name": "Pin_1",
+        "etype": "passive"
+      },
+      "J5.1": {
+        "name": "Pin_1",
+        "etype": "passive"
+      },
+      "U1.1": {
+        "name": "VIN",
+        "etype": "power_out"
+      },
+      "U1.2": {
+        "name": "GND",
+        "etype": "bidirectional"
+      },
+      "U1.3": {
+        "name": "GPIO13",
+        "etype": "bidirectional"
+      },
+      "U1.4": {
+        "name": "GPIO12",
+        "etype": "bidirectional"
+      },
+      "U1.5": {
+        "name": "GPIO14",
+        "etype": "bidirectional"
+      },
+      "U1.6": {
+        "name": "GPIO27",
+        "etype": "bidirectional"
+      },
+      "U1.7": {
+        "name": "GPIO26",
+        "etype": "bidirectional"
+      },
+      "U1.8": {
+        "name": "GPIO25",
+        "etype": "bidirectional"
+      },
+      "U1.9": {
+        "name": "GPIO33",
+        "etype": "bidirectional"
+      },
+      "U1.10": {
+        "name": "GPIO32",
+        "etype": "bidirectional"
+      },
+      "U1.11": {
+        "name": "GPIO35",
+        "etype": "bidirectional"
+      },
+      "U1.12": {
+        "name": "GPIO34",
+        "etype": "bidirectional"
+      },
+      "U1.13": {
+        "name": "GPIO39",
+        "etype": "bidirectional"
+      },
+      "U1.14": {
+        "name": "GPIO36",
+        "etype": "bidirectional"
+      },
+      "U1.15": {
+        "name": "EN",
+        "etype": "bidirectional"
+      },
+      "U1.16": {
+        "name": "3.3v",
+        "etype": "output"
+      },
+      "U1.17": {
+        "name": "GND",
+        "etype": "power_in"
+      },
+      "U1.18": {
+        "name": "GPIO15",
+        "etype": "bidirectional"
+      },
+      "U1.19": {
+        "name": "GPIO2",
+        "etype": "bidirectional"
+      },
+      "U1.20": {
+        "name": "GPIO4",
+        "etype": "bidirectional"
+      },
+      "U1.21": {
+        "name": "GPIO16",
+        "etype": "bidirectional"
+      },
+      "U1.22": {
+        "name": "GPIO17",
+        "etype": "bidirectional"
+      },
+      "U1.23": {
+        "name": "GPIO5",
+        "etype": "bidirectional"
+      },
+      "U1.24": {
+        "name": "GPIO18",
+        "etype": "bidirectional"
+      },
+      "U1.25": {
+        "name": "GPIO19",
+        "etype": "bidirectional"
+      },
+      "U1.26": {
+        "name": "GPIO21",
+        "etype": "bidirectional"
+      },
+      "U1.27": {
+        "name": "GPIO3",
+        "etype": "bidirectional"
+      },
+      "U1.28": {
+        "name": "GPIO1",
+        "etype": "bidirectional"
+      },
+      "U1.29": {
+        "name": "GPIO22",
+        "etype": "bidirectional"
+      },
+      "U1.30": {
+        "name": "GPIO23",
+        "etype": "bidirectional"
+      }
+    },
+    "nets": {
+      "3v3": [
+        "J1.1",
+        "J2.1",
+        "J5.1",
+        "U1.16"
+      ],
+      "CLK": [
+        "J1.4",
+        "J2.4",
+        "J4.1",
+        "U1.24"
+      ],
+      "CS1": [
+        "J2.2",
+        "U1.20"
+      ],
+      "CS2": [
+        "J1.2",
+        "U1.23"
+      ],
+      "GND": [
+        "J1.6",
+        "J2.6",
+        "J3.2",
+        "U1.2",
+        "U1.17"
+      ],
+      "MISO": [
+        "J1.5",
+        "J2.5",
+        "U1.25"
+      ],
+      "MOSI": [
+        "J1.3",
+        "J2.3",
+        "U1.30"
+      ],
+      "VIN": [
+        "J3.1",
+        "U1.1"
+      ]
+    },
+    "no_connect": {
+      "count": 21,
+      "pins": [
+        "U1.3",
+        "U1.4",
+        "U1.5",
+        "U1.6",
+        "U1.7",
+        "U1.8",
+        "U1.9",
+        "U1.10",
+        "U1.11",
+        "U1.12",
+        "U1.13",
+        "U1.14",
+        "U1.15",
+        "U1.18",
+        "U1.19",
+        "U1.21",
+        "U1.22",
+        "U1.26",
+        "U1.27",
+        "U1.28",
+        "U1.29"
+      ],
+      "positions": {
+        "50.8,39.37": [
+          "U1.13"
+        ],
+        "50.8,62.23": [
+          "U1.4"
+        ],
+        "78.74,62.23": [
+          "U1.19"
+        ],
+        "50.8,44.45": [
+          "U1.11"
+        ],
+        "78.74,64.77": [
+          "U1.18"
+        ],
+        "78.74,54.61": [
+          "U1.22"
+        ],
+        "50.8,36.83": [
+          "U1.14"
+        ],
+        "50.8,46.99": [
+          "U1.10"
+        ],
+        "50.8,34.29": [
+          "U1.15"
+        ],
+        "50.8,49.53": [
+          "U1.9"
+        ],
+        "50.8,64.77": [
+          "U1.3"
+        ],
+        "50.8,57.15": [
+          "U1.6"
+        ],
+        "78.74,36.83": [
+          "U1.29"
+        ],
+        "50.8,41.91": [
+          "U1.12"
+        ],
+        "78.74,39.37": [
+          "U1.28"
+        ],
+        "78.74,44.45": [
+          "U1.26"
+        ],
+        "50.8,52.07": [
+          "U1.8"
+        ],
+        "78.74,57.15": [
+          "U1.21"
+        ],
+        "78.74,41.91": [
+          "U1.27"
+        ],
+        "50.8,59.69": [
+          "U1.5"
+        ],
+        "50.8,54.61": [
+          "U1.7"
+        ]
+      }
+    },
+    "pins_without_net": [
+      "U1.3",
+      "U1.4",
+      "U1.5",
+      "U1.6",
+      "U1.7",
+      "U1.8",
+      "U1.9",
+      "U1.10",
+      "U1.11",
+      "U1.12",
+      "U1.13",
+      "U1.14",
+      "U1.15",
+      "U1.18",
+      "U1.19",
+      "U1.21",
+      "U1.22",
+      "U1.26",
+      "U1.27",
+      "U1.28",
+      "U1.29"
+    ],
+    "floating_pins": []
+  },
+  "pcb_nets": {
+    "3v3": [
+      "J1.1",
+      "J2.1",
+      "J5.1",
+      "U1.16"
+    ],
+    "CLK": [
+      "J1.4",
+      "J2.4",
+      "J4.1",
+      "U1.24"
+    ],
+    "CS1": [
+      "J2.2",
+      "U1.20"
+    ],
+    "CS2": [
+      "J1.2",
+      "U1.23"
+    ],
+    "GND": [
+      "J1.6",
+      "J2.6",
+      "J3.2",
+      "U1.2",
+      "U1.17"
+    ],
+    "MISO": [
+      "J1.5",
+      "J2.5",
+      "U1.25"
+    ],
+    "MOSI": [
+      "J1.3",
+      "J2.3",
+      "U1.30"
+    ],
+    "VIN": [
+      "J3.1",
+      "U1.1"
+    ],
+    "unconnected-(U1-EN-Pad15)": [
+      "U1.15"
+    ],
+    "unconnected-(U1-GPIO1-Pad28)": [
+      "U1.28"
+    ],
+    "unconnected-(U1-GPIO12-Pad4)": [
+      "U1.4"
+    ],
+    "unconnected-(U1-GPIO13-Pad3)": [
+      "U1.3"
+    ],
+    "unconnected-(U1-GPIO14-Pad5)": [
+      "U1.5"
+    ],
+    "unconnected-(U1-GPIO15-Pad18)": [
+      "U1.18"
+    ],
+    "unconnected-(U1-GPIO16-Pad21)": [
+      "U1.21"
+    ],
+    "unconnected-(U1-GPIO17-Pad22)": [
+      "U1.22"
+    ],
+    "unconnected-(U1-GPIO2-Pad19)": [
+      "U1.19"
+    ],
+    "unconnected-(U1-GPIO21-Pad26)": [
+      "U1.26"
+    ],
+    "unconnected-(U1-GPIO22-Pad29)": [
+      "U1.29"
+    ],
+    "unconnected-(U1-GPIO25-Pad8)": [
+      "U1.8"
+    ],
+    "unconnected-(U1-GPIO26-Pad7)": [
+      "U1.7"
+    ],
+    "unconnected-(U1-GPIO27-Pad6)": [
+      "U1.6"
+    ],
+    "unconnected-(U1-GPIO3-Pad27)": [
+      "U1.27"
+    ],
+    "unconnected-(U1-GPIO32-Pad10)": [
+      "U1.10"
+    ],
+    "unconnected-(U1-GPIO33-Pad9)": [
+      "U1.9"
+    ],
+    "unconnected-(U1-GPIO34-Pad12)": [
+      "U1.12"
+    ],
+    "unconnected-(U1-GPIO35-Pad11)": [
+      "U1.11"
+    ],
+    "unconnected-(U1-GPIO36-Pad14)": [
+      "U1.14"
+    ],
+    "unconnected-(U1-GPIO39-Pad13)": [
+      "U1.13"
+    ]
+  },
+  "esp32_pinmap": {
+    "1": {
+      "gpio": "VIN",
+      "expected_devkit_v1": "VIN",
+      "symbol_matches_devkit": true,
+      "sch_net": "VIN",
+      "pcb_net": "VIN",
+      "xy": [
+        15.325,
+        45.08
+      ],
+      "note": ""
+    },
+    "2": {
+      "gpio": "GND",
+      "expected_devkit_v1": "GND",
+      "symbol_matches_devkit": true,
+      "sch_net": "GND",
+      "pcb_net": "GND",
+      "xy": [
+        15.325,
+        42.54
+      ],
+      "note": ""
+    },
+    "3": {
+      "gpio": "GPIO13",
+      "expected_devkit_v1": "GPIO13",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO13-Pad3)",
+      "xy": [
+        15.325,
+        40.0
+      ],
+      "note": ""
+    },
+    "4": {
+      "gpio": "GPIO12",
+      "expected_devkit_v1": "GPIO12",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO12-Pad4)",
+      "xy": [
+        15.325,
+        37.46
+      ],
+      "note": "strapping (flash voltage)"
+    },
+    "5": {
+      "gpio": "GPIO14",
+      "expected_devkit_v1": "GPIO14",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO14-Pad5)",
+      "xy": [
+        15.325,
+        34.92
+      ],
+      "note": ""
+    },
+    "6": {
+      "gpio": "GPIO27",
+      "expected_devkit_v1": "GPIO27",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO27-Pad6)",
+      "xy": [
+        15.325,
+        32.38
+      ],
+      "note": ""
+    },
+    "7": {
+      "gpio": "GPIO26",
+      "expected_devkit_v1": "GPIO26",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO26-Pad7)",
+      "xy": [
+        15.325,
+        29.84
+      ],
+      "note": ""
+    },
+    "8": {
+      "gpio": "GPIO25",
+      "expected_devkit_v1": "GPIO25",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO25-Pad8)",
+      "xy": [
+        15.325,
+        27.3
+      ],
+      "note": ""
+    },
+    "9": {
+      "gpio": "GPIO33",
+      "expected_devkit_v1": "GPIO33",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO33-Pad9)",
+      "xy": [
+        15.325,
+        24.76
+      ],
+      "note": ""
+    },
+    "10": {
+      "gpio": "GPIO32",
+      "expected_devkit_v1": "GPIO32",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO32-Pad10)",
+      "xy": [
+        15.325,
+        22.22
+      ],
+      "note": ""
+    },
+    "11": {
+      "gpio": "GPIO35",
+      "expected_devkit_v1": "GPIO35",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO35-Pad11)",
+      "xy": [
+        15.325,
+        19.68
+      ],
+      "note": ""
+    },
+    "12": {
+      "gpio": "GPIO34",
+      "expected_devkit_v1": "GPIO34",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO34-Pad12)",
+      "xy": [
+        15.325,
+        17.14
+      ],
+      "note": ""
+    },
+    "13": {
+      "gpio": "GPIO39",
+      "expected_devkit_v1": "GPIO39",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO39-Pad13)",
+      "xy": [
+        15.325,
+        14.6
+      ],
+      "note": ""
+    },
+    "14": {
+      "gpio": "GPIO36",
+      "expected_devkit_v1": "GPIO36",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO36-Pad14)",
+      "xy": [
+        15.325,
+        12.06
+      ],
+      "note": ""
+    },
+    "15": {
+      "gpio": "EN",
+      "expected_devkit_v1": "EN",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-EN-Pad15)",
+      "xy": [
+        15.325,
+        9.52
+      ],
+      "note": ""
+    },
+    "16": {
+      "gpio": "3.3v",
+      "expected_devkit_v1": "3.3v",
+      "symbol_matches_devkit": true,
+      "sch_net": "3v3",
+      "pcb_net": "3v3",
+      "xy": [
+        40.725,
+        45.08
+      ],
+      "note": ""
+    },
+    "17": {
+      "gpio": "GND",
+      "expected_devkit_v1": "GND",
+      "symbol_matches_devkit": true,
+      "sch_net": "GND",
+      "pcb_net": "GND",
+      "xy": [
+        40.725,
+        42.54
+      ],
+      "note": ""
+    },
+    "18": {
+      "gpio": "GPIO15",
+      "expected_devkit_v1": "GPIO15",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO15-Pad18)",
+      "xy": [
+        40.725,
+        40.0
+      ],
+      "note": "strapping (boot log - must be low at boot)"
+    },
+    "19": {
+      "gpio": "GPIO2",
+      "expected_devkit_v1": "GPIO2",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO2-Pad19)",
+      "xy": [
+        40.725,
+        37.46
+      ],
+      "note": "strapping (boot mode)"
+    },
+    "20": {
+      "gpio": "GPIO4",
+      "expected_devkit_v1": "GPIO4",
+      "symbol_matches_devkit": true,
+      "sch_net": "CS1",
+      "pcb_net": "CS1",
+      "xy": [
+        40.725,
+        34.92
+      ],
+      "note": ""
+    },
+    "21": {
+      "gpio": "GPIO16",
+      "expected_devkit_v1": "GPIO16",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO16-Pad21)",
+      "xy": [
+        40.725,
+        32.38
+      ],
+      "note": ""
+    },
+    "22": {
+      "gpio": "GPIO17",
+      "expected_devkit_v1": "GPIO17",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO17-Pad22)",
+      "xy": [
+        40.725,
+        29.84
+      ],
+      "note": ""
+    },
+    "23": {
+      "gpio": "GPIO5",
+      "expected_devkit_v1": "GPIO5",
+      "symbol_matches_devkit": true,
+      "sch_net": "CS2",
+      "pcb_net": "CS2",
+      "xy": [
+        40.725,
+        27.3
+      ],
+      "note": "strapping (SDIO timing - has internal pull-up, usable as CS)"
+    },
+    "24": {
+      "gpio": "GPIO18",
+      "expected_devkit_v1": "GPIO18",
+      "symbol_matches_devkit": true,
+      "sch_net": "CLK",
+      "pcb_net": "CLK",
+      "xy": [
+        40.725,
+        24.76
+      ],
+      "note": ""
+    },
+    "25": {
+      "gpio": "GPIO19",
+      "expected_devkit_v1": "GPIO19",
+      "symbol_matches_devkit": true,
+      "sch_net": "MISO",
+      "pcb_net": "MISO",
+      "xy": [
+        40.725,
+        22.22
+      ],
+      "note": ""
+    },
+    "26": {
+      "gpio": "GPIO21",
+      "expected_devkit_v1": "GPIO21",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO21-Pad26)",
+      "xy": [
+        40.725,
+        19.68
+      ],
+      "note": ""
+    },
+    "27": {
+      "gpio": "GPIO3",
+      "expected_devkit_v1": "GPIO3",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO3-Pad27)",
+      "xy": [
+        40.725,
+        17.14
+      ],
+      "note": ""
+    },
+    "28": {
+      "gpio": "GPIO1",
+      "expected_devkit_v1": "GPIO1",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO1-Pad28)",
+      "xy": [
+        40.725,
+        14.6
+      ],
+      "note": ""
+    },
+    "29": {
+      "gpio": "GPIO22",
+      "expected_devkit_v1": "GPIO22",
+      "symbol_matches_devkit": true,
+      "sch_net": null,
+      "pcb_net": "unconnected-(U1-GPIO22-Pad29)",
+      "xy": [
+        40.725,
+        12.06
+      ],
+      "note": ""
+    },
+    "30": {
+      "gpio": "GPIO23",
+      "expected_devkit_v1": "GPIO23",
+      "symbol_matches_devkit": true,
+      "sch_net": "MOSI",
+      "pcb_net": "MOSI",
+      "xy": [
+        40.725,
+        9.52
+      ],
+      "note": ""
+    }
+  },
+  "cross_check": {
+    "all_match": true,
+    "per_net": {
+      "3v3": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      },
+      "CLK": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      },
+      "CS1": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      },
+      "CS2": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      },
+      "GND": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      },
+      "MISO": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      },
+      "MOSI": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      },
+      "VIN": {
+        "match": true,
+        "only_schematic": [],
+        "only_pcb": []
+      }
+    },
+    "kicad_auto_single_pad_nets": [
+      "U1.10",
+      "U1.11",
+      "U1.12",
+      "U1.13",
+      "U1.14",
+      "U1.15",
+      "U1.18",
+      "U1.19",
+      "U1.21",
+      "U1.22",
+      "U1.26",
+      "U1.27",
+      "U1.28",
+      "U1.29",
+      "U1.3",
+      "U1.4",
+      "U1.5",
+      "U1.6",
+      "U1.7",
+      "U1.8",
+      "U1.9"
+    ]
+  }
+}

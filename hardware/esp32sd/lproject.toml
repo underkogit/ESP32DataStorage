@@ -1,0 +1,87 @@
+version = 1
+name = ""
+
+[[layers]]
+name = "esp32sd-B_Cu - Outline #1"
+color = [
+    220,
+    220,
+    220,
+]
+is_visible = false
+is_enabled = true
+bounds = [
+    200.0,
+    173.0,
+    265.00000000000006,
+    234.0,
+]
+shapes = []
+offset = [
+    200.0,
+    173.0,
+]
+mirror_x = false
+mirror_y = false
+
+[layers.source.Gcode]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\esp32sd-B_Cu - Outline #1.nc'
+
+[layers.params]
+power_percent = 50.0
+feed_rate = 1000.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers]]
+name = "exportc"
+color = [
+    220,
+    220,
+    220,
+]
+is_visible = true
+is_enabled = true
+bounds = [
+    199.5,
+    172.5,
+    265.4899999999999,
+    234.5,
+]
+shapes = []
+offset = [
+    199.5,
+    172.5,
+]
+mirror_x = false
+mirror_y = false
+
+[layers.source.Svg]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\exportc.svg'
+
+[layers.params]
+power_percent = 50.0
+feed_rate = 1000.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[machine]
+port = "COM14"
+baudrate = 115200
+work_area_mm = [
+    380.0,
+    370.0,
+]
+jog_feed = 1000.0
+jog_step = 1.0
+passes = 1

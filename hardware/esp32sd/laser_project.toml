@@ -1,0 +1,584 @@
+version = 1
+name = ""
+
+[[layers]]
+id = 2
+group = 4
+name = "Vector"
+source = "Vector"
+is_visible = false
+is_enabled = false
+bounds = [
+    139.0,
+    109.0,
+    151.5,
+    121.5,
+]
+mirror_x = false
+mirror_y = false
+
+[layers.params]
+power_percent = 10.0
+feed_rate = 570.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers.shapes]]
+closed = false
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 139.25
+y = 121.25
+
+[layers.shapes.nodes.handle_in]
+x = 139.25
+y = 121.25
+
+[layers.shapes.nodes.handle_out]
+x = 139.25
+y = 121.25
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 139.25
+y = 109.25
+
+[layers.shapes.nodes.handle_in]
+x = 139.25
+y = 109.25
+
+[layers.shapes.nodes.handle_out]
+x = 139.25
+y = 109.25
+
+[layers.shapes.stroke]
+width_mm = 0.5
+line_cap = "Butt"
+line_join = "Miter"
+closed = true
+
+[[layers.shapes]]
+closed = false
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 139.25
+y = 109.25
+
+[layers.shapes.nodes.handle_in]
+x = 139.25
+y = 109.25
+
+[layers.shapes.nodes.handle_out]
+x = 139.25
+y = 109.25
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 151.25
+y = 109.25
+
+[layers.shapes.nodes.handle_in]
+x = 151.25
+y = 109.25
+
+[layers.shapes.nodes.handle_out]
+x = 151.25
+y = 109.25
+
+[layers.shapes.stroke]
+width_mm = 0.5
+line_cap = "Butt"
+line_join = "Miter"
+closed = true
+
+[[layers]]
+id = 3
+group = 4
+name = "esp32sd-B_Cu - Outline #1"
+is_visible = false
+is_enabled = false
+bounds = [
+    191.38613891601563,
+    146.60397338867188,
+    255.38613891601563,
+    206.60397338867188,
+]
+shapes = []
+mirror_x = false
+mirror_y = false
+
+[layers.source.Gcode]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\esp32sd-B_Cu - Outline #1.nc'
+
+[layers.params]
+power_percent = 20.0
+feed_rate = 1000.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers]]
+id = 1
+group = 4
+name = "esp32sd-F_Cu"
+is_visible = true
+is_enabled = true
+bounds = [
+    192.0,
+    147.0,
+    255.0,
+    206.0,
+]
+shapes = []
+mirror_x = false
+mirror_y = false
+
+[layers.source.Svg]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\esp32sd-F_Cu.svg'
+
+[layers.params]
+power_percent = 20.0
+feed_rate = 770.0
+passes = 1
+dynamic_power = false
+pixels_per_mm = 15.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers]]
+id = 13
+group = 11
+name = "esp32sd-B_Cu - Outline #1"
+is_visible = false
+is_enabled = false
+bounds = [
+    87.38613891601563,
+    113.60397338867188,
+    151.38613891601563,
+    173.60397338867188,
+]
+shapes = []
+mirror_x = false
+mirror_y = false
+
+[layers.source.Gcode]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\esp32sd-B_Cu - Outline #1.nc'
+
+[layers.params]
+power_percent = 20.0
+feed_rate = 1000.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers]]
+id = 14
+group = 11
+name = "esp32sd-F_Cu"
+is_visible = false
+is_enabled = false
+bounds = [
+    91.0,
+    48.0,
+    154.0,
+    107.0,
+]
+shapes = []
+mirror_x = false
+mirror_y = false
+
+[layers.source.Svg]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\esp32sd-F_Cu.svg'
+
+[layers.params]
+power_percent = 15.0
+feed_rate = 770.0
+passes = 1
+dynamic_power = false
+pixels_per_mm = 15.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers]]
+id = 6
+group = 5
+name = "Vector"
+source = "Vector"
+is_visible = false
+is_enabled = false
+bounds = [
+    140.0,
+    110.0,
+    152.5,
+    122.5,
+]
+mirror_x = false
+mirror_y = false
+
+[layers.params]
+power_percent = 10.0
+feed_rate = 570.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers.shapes]]
+closed = false
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 140.25
+y = 122.25
+
+[layers.shapes.nodes.handle_in]
+x = 140.25
+y = 122.25
+
+[layers.shapes.nodes.handle_out]
+x = 140.25
+y = 122.25
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 140.25
+y = 110.25
+
+[layers.shapes.nodes.handle_in]
+x = 140.25
+y = 110.25
+
+[layers.shapes.nodes.handle_out]
+x = 140.25
+y = 110.25
+
+[layers.shapes.stroke]
+width_mm = 0.5
+line_cap = "Butt"
+line_join = "Miter"
+closed = true
+
+[[layers.shapes]]
+closed = false
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 140.25
+y = 110.25
+
+[layers.shapes.nodes.handle_in]
+x = 140.25
+y = 110.25
+
+[layers.shapes.nodes.handle_out]
+x = 140.25
+y = 110.25
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 152.25
+y = 110.25
+
+[layers.shapes.nodes.handle_in]
+x = 152.25
+y = 110.25
+
+[layers.shapes.nodes.handle_out]
+x = 152.25
+y = 110.25
+
+[layers.shapes.stroke]
+width_mm = 0.5
+line_cap = "Butt"
+line_join = "Miter"
+closed = true
+
+[[layers]]
+id = 7
+group = 5
+name = "esp32sd-B_Cu - Outline #1"
+is_visible = false
+is_enabled = false
+bounds = [
+    192.38613891601563,
+    147.60397338867188,
+    256.3861389160156,
+    207.60397338867188,
+]
+shapes = []
+mirror_x = false
+mirror_y = false
+
+[layers.source.Gcode]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\esp32sd-B_Cu - Outline #1.nc'
+
+[layers.params]
+power_percent = 20.0
+feed_rate = 1000.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers]]
+id = 8
+group = 5
+name = "esp32sd-B_Cu"
+is_visible = true
+is_enabled = true
+bounds = [
+    192.0,
+    147.0,
+    254.99,
+    206.0,
+]
+shapes = []
+mirror_x = true
+mirror_y = false
+
+[layers.source.Svg]
+path = 'C:\Users\UnderKo\Documents\PlatformIO\Projects\ESP32DataStorage\hardware\esp32sd\gerber\esp32sd-B_Cu.svg'
+
+[layers.params]
+power_percent = 15.0
+feed_rate = 770.0
+passes = 1
+dynamic_power = false
+pixels_per_mm = 20.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers]]
+id = 10
+group = 9
+name = "Слой 1"
+source = "Vector"
+is_visible = true
+is_enabled = true
+bounds = [
+    191.75,
+    146.75,
+    255.25,
+    207.25,
+]
+mirror_x = false
+mirror_y = false
+
+[layers.params]
+power_percent = 50.0
+feed_rate = 1000.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[layers.shapes]]
+closed = false
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 192.0
+y = 207.0
+
+[layers.shapes.nodes.handle_in]
+x = 192.0
+y = 207.0
+
+[layers.shapes.nodes.handle_out]
+x = 192.0
+y = 207.0
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 192.0
+y = 147.0
+
+[layers.shapes.nodes.handle_in]
+x = 192.0
+y = 147.0
+
+[layers.shapes.nodes.handle_out]
+x = 192.0
+y = 147.0
+
+[layers.shapes.stroke]
+width_mm = 0.5
+line_cap = "Butt"
+line_join = "Miter"
+closed = true
+
+[[layers.shapes]]
+closed = false
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 192.0
+y = 147.0
+
+[layers.shapes.nodes.handle_in]
+x = 192.0
+y = 147.0
+
+[layers.shapes.nodes.handle_out]
+x = 192.0
+y = 147.0
+
+[[layers.shapes.nodes]]
+kind = "Corner"
+
+[layers.shapes.nodes.point]
+x = 255.0
+y = 147.0
+
+[layers.shapes.nodes.handle_in]
+x = 255.0
+y = 147.0
+
+[layers.shapes.nodes.handle_out]
+x = 255.0
+y = 147.0
+
+[layers.shapes.stroke]
+width_mm = 0.5
+line_cap = "Butt"
+line_join = "Miter"
+closed = true
+
+[[layers]]
+id = 16
+group = 16
+name = "фывфывфвы"
+is_visible = true
+is_enabled = true
+bounds = [
+    119.0,
+    192.0,
+    186.5,
+    207.0,
+]
+shapes = []
+mirror_x = false
+mirror_y = false
+
+[layers.source.Text]
+content = "фывфывфвы"
+font_size_mm = 12.5
+
+[layers.params]
+power_percent = 50.0
+feed_rate = 1000.0
+passes = 1
+dynamic_power = true
+pixels_per_mm = 10.0
+threshold = 128
+dither = false
+invert = false
+engrave_mode = "Raster"
+
+[[groups]]
+id = 4
+name = "UP"
+collapsed = false
+visible = false
+enabled = false
+
+[[groups]]
+id = 11
+name = "UP копия"
+collapsed = true
+visible = false
+enabled = false
+
+[[groups]]
+id = 5
+name = "Down"
+collapsed = false
+visible = true
+enabled = true
+
+[[groups]]
+id = 9
+name = "ТестРазметки"
+collapsed = false
+visible = true
+enabled = false
+
+[[groups]]
+id = 15
+name = "Группа 1"
+collapsed = false
+visible = true
+enabled = true
+
+[[groups]]
+id = 16
+name = "Группа 2"
+collapsed = false
+visible = true
+enabled = true
+
+[machine]
+port = "COM14"
+baudrate = 115200
+work_area_mm = [
+    380.0,
+    370.0,
+]
+jog_feed = 1000.0
+jog_step = 0.1
+spindle_max = 1000.0
+passes = 1
+start_gcode = ""
+end_gcode = ""

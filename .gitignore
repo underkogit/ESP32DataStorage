@@ -7,3 +7,4 @@
 .vs
 src/config.cpp
 /src/config.cpp
+__pycache__/

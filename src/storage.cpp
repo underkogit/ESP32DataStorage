@@ -6,7 +6,7 @@
 
 Storage::Storage(const StorageDef& def, int index)
     : _def(def), _index(index), _spi(nullptr),
-      _sd(new fs::SDFS(fs::FSImplPtr(new VFSImpl()))), _ready(false) {
+      _sd(new fs::SDFS(fs::FSImplPtr(new VFSImpl()))), _ready(false), _fails(0) {
     snprintf(_mount, sizeof(_mount), "/sd%d", _index);
     _mount[sizeof(_mount) - 1] = '\0';
 }
@@ -37,12 +37,19 @@ void Storage::end() {
 
 bool Storage::check() {
     if (!_ready) return false;
-    if (_sd->cardType() == CARD_NONE) {
-        logging::put(String("[STORAGE] ") + _def.name + ": card removed");
-        end();
-        return false;
+
+    static uint8_t probe[512];
+    if (_sd->readRAW(probe, 0)) {
+        _fails = 0;
+        return true;
     }
-    return true;
+
+    if (++_fails < 2) return true;
+
+    _fails = 0;
+    end();
+    logging::put(String("[STORAGE] ") + _def.name + ": card removed");
+    return false;
 }
 void Storage::poll() {
     if (_ready) check();
@@ -52,9 +59,16 @@ namespace storage {
 
 static std::vector<Storage*> cards;
 static unsigned long lastPoll = 0;
+static unsigned long lastMountTry = 0;
 static const unsigned long pollInterval = 1000;
+static const unsigned long mountRetryInterval = 10000;
 
 void setup() {
+    for (size_t i = 0; i < STORAGE_CARD_COUNT; i++) {
+        pinMode(STORAGE_CARDS[i].cs, OUTPUT);
+        digitalWrite(STORAGE_CARDS[i].cs, HIGH);
+    }
+
     for (size_t i = 0; i < STORAGE_CARD_COUNT; i++) {
         Storage* s = new Storage(STORAGE_CARDS[i], static_cast<int>(i));
         s->begin();
@@ -65,15 +79,25 @@ void setup() {
 
 void poll() {
     unsigned long now = millis();
-    if (now - lastPoll < pollInterval) return;
-    lastPoll = now;
+
+    if (now - lastPoll >= pollInterval) {
+        lastPoll = now;
+        bool lost = false;
+        for (Storage* s : cards) {
+            if (!s->ready()) continue;
+            s->poll();
+            if (!s->ready()) lost = true;
+        }
+        if (lost) lastMountTry = now;
+    }
+
+    if (now - lastMountTry < mountRetryInterval) return;
+    lastMountTry = now;
 
     for (Storage* s : cards) {
-        bool wasReady = s->ready();
-        s->poll();
-        if (wasReady && !s->ready()) {
-            logging::put(String("[STORAGE] ") + s->def().name + ": unmounted by poll");
-        }
+        if (s->ready()) continue;
+        logging::put(String("[STORAGE] ") + s->def().name + ": mount retry");
+        s->begin();
     }
 }
 

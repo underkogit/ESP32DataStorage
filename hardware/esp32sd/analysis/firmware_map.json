@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-01T11:28:11+03:00",
+  "generator": "hardware/esp32sd/tools/dump.py",
+  "firmware": {
+    "source": [
+      "include\\config.h",
+      "src\\config.cpp"
+    ],
+    "sha256_16": {
+      "config.h": "7d8f5d8de7a6c721",
+      "config.cpp": "1874a7a3297f813d"
+    },
+    "spi_defines": {
+      "SPI_SCK_PIN": 18,
+      "SPI_MISO_PIN": 19,
+      "SPI_MOSI_PIN": 23
+    },
+    "log_card_index": 0,
+    "log_card_name": "card1",
+    "cards": [
+      {
+        "name": "card1",
+        "cs_gpio": 4,
+        "sck_gpio": 18,
+        "miso_gpio": 19,
+        "mosi_gpio": 23,
+        "cs_net": "CS1",
+        "cs_esp32_pad": "U1.20",
+        "cs_socket_pins": [
+          "J2.2"
+        ],
+        "socket": "J2",
+        "socket_pinout_ok": true,
+        "spi_nets_match": true,
+        "spi_gpios": {
+          "sck_gpio": "U1.24",
+          "miso_gpio": "U1.25",
+          "mosi_gpio": "U1.30"
+        }
+      },
+      {
+        "name": "card2",
+        "cs_gpio": 5,
+        "sck_gpio": 18,
+        "miso_gpio": 19,
+        "mosi_gpio": 23,
+        "cs_net": "CS2",
+        "cs_esp32_pad": "U1.23",
+        "cs_socket_pins": [
+          "J1.2"
+        ],
+        "socket": "J1",
+        "socket_pinout_ok": true,
+        "spi_nets_match": true,
+        "spi_gpios": {
+          "sck_gpio": "U1.24",
+          "miso_gpio": "U1.25",
+          "mosi_gpio": "U1.30"
+        }
+      }
+    ],
+    "gpio_to_net": {
+      "GPIO4": {
+        "net": "CS1",
+        "esp32_pad": "U1.20",
+        "other_pins": [
+          "J2.2"
+        ],
+        "device": "U1"
+      },
+      "GPIO5": {
+        "net": "CS2",
+        "esp32_pad": "U1.23",
+        "other_pins": [
+          "J1.2"
+        ],
+        "device": "U1"
+      },
+      "GPIO18": {
+        "net": "CLK",
+        "esp32_pad": "U1.24",
+        "other_pins": [
+          "J1.4",
+          "J2.4",
+          "J4.1"
+        ],
+        "device": "U1"
+      },
+      "GPIO19": {
+        "net": "MISO",
+        "esp32_pad": "U1.25",
+        "other_pins": [
+          "J1.5",
+          "J2.5"
+        ],
+        "device": "U1"
+      },
+      "GPIO23": {
+        "net": "MOSI",
+        "esp32_pad": "U1.30",
+        "other_pins": [
+          "J1.3",
+          "J2.3"
+        ],
+        "device": "U1"
+      }
+    },
+    "socket_pinout": {
+      "J1": {
+        "pinout": {
+          "1": "3v3",
+          "4": "CLK",
+          "2": "CS2",
+          "6": "GND",
+          "5": "MISO",
+          "3": "MOSI"
+        },
+        "ok": true
+      },
+      "J2": {
+        "pinout": {
+          "1": "3v3",
+          "4": "CLK",
+          "2": "CS1",
+          "6": "GND",
+          "5": "MISO",
+          "3": "MOSI"
+        },
+        "ok": true
+      }
+    },
+    "firmware_matches_board": true
+  }
+}
